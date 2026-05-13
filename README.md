@@ -1,17 +1,6 @@
 # Talat Portfolio - Next.js Migration
 
-This is a Next.js migration of the original PHP-based portfolio website for Talat Doğan Evci.
-
-## Original Project
-
-The original project was a PHP-based portfolio with:
-- MySQL database for projects and contact messages
-- PHP backend with API endpoints
-- Static HTML/CSS/JS frontend
-- Admin panel for managing content
-- Interactive terminal for running Python cybersecurity tools
-
-## Migration Changes
+This is a Next.js portfolio website for Talat Doğan Evci.
 
 ### Frontend
 - Converted from PHP/HTML to React/Next.js components
